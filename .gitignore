@@ -1,0 +1,14 @@
+# Node / tooling
+node_modules/
+.dist/
+.tmp/
+.DS_Store
+.env
+
+# CF-related builds
+.workers/
+.output/
+
+# Editor
+.vscode/
+.idea/
